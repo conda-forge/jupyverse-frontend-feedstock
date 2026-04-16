@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.1.1"
 
 package:
   name: jupyverse-frontend
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-frontend/jupyverse_frontend-${{ version }}.tar.gz
-    sha256: a57fc93006d5848aedc67a74812ea711f8d18a4763e847cafb3173cd9c1818ec
+    sha256: f84ebab9e942ef7982c7aa0379b5dc99934d91de9cfffafccad59979ce7bfccd
 
 build:
   noarch: python
