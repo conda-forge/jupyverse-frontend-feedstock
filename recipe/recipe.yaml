@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.1"
+  version: "0.1.2"
 
 package:
   name: jupyverse-frontend
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-frontend/jupyverse_frontend-${{ version }}.tar.gz
-    sha256: f84ebab9e942ef7982c7aa0379b5dc99934d91de9cfffafccad59979ce7bfccd
+    sha256: 7996d92fcc2b75f072725f158250b988e73b61533373e5dc181ad2452c0842fb
 
 build:
   noarch: python
@@ -21,7 +21,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - uv-build
+    - uv-build >=0.11.32,<0.12
   run:
     - python >=${{ python_min }}
     - jupyverse-api >=0.15.0,<0.16.0
@@ -30,7 +30,9 @@ tests:
   - python:
       imports: jupyverse_frontend
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   license: BSD-3-Clause
