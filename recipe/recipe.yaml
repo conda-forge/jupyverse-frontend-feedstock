@@ -24,7 +24,7 @@ requirements:
     - uv-build >=0.11.32,<0.12
   run:
     - python >=${{ python_min }}
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
 
 tests:
   - python:
